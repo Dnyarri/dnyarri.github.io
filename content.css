@@ -288,3 +288,16 @@ td.compare {
     border: thin solid #7c7c7c;
     border-radius: 6px;
 }
+
+.butt {
+    background: linear-gradient(to bottom right,
+            rgba(255, 255, 255, 0.5),
+            rgba(0, 0, 0, 0.5)),
+        linear-gradient(0deg,
+            rgba(0, 0, 0, 0.5),
+            rgba(255, 255, 255, 0.5));
+    background-blend-mode: screen, multiply;
+    border: 1px double rgba(0, 0, 0, 0.75);
+    border-radius: 4px / 25%;
+    padding: 2px 4px;
+}

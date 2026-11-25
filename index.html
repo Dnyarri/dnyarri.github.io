@@ -1,124 +1,140 @@
 <!DOCTYPE html>
 <html lang='en-US'>
+
 <head>
-    <link rel='icon' href='vaba.svg' type='image/svg+xml'>
-    <link rel='author' href='mailto:ilyarazmanov@gmail.com'>
-    <link rel='canonical' href='https://dnyarri.github.io/index.html'/>
-    <meta charset='utf-8' />
-    <meta name='author' content='Ilyich the Toad'>
-    <meta name='description' content='Python freeware for POV-Ray, Scale2x, Scale3x, Scale2xSFX, Scale2xSFX; PPM and PGM image support; barycentric image interpolation; batch processing with LibreOffice, ffmpeg, etc.'>
-    <meta name='keywords' content='Python, POVRay, Wavefront, Autodesk, stereolithography, Scale2x, Scale3x, Scale2xSFX, Scale3xSFX, AdvMAME2x, AdvMAME3x, batch, 3D, image, convert, freeware, 3D-print, conversion, LibreOffice, optivorbis'>
-    <meta name='robots' content='all'>
-    <meta name='google-site-verification' content='QktvPQafCXPocfm38M5eBb3bniwuaJJh6Bx7YDE4AgU' />
-    <meta name='yandex-verification' content='54351d4014245630' />
-    <link rel='stylesheet' href='toc.css' type='text/css'>
-    <link rel='stylesheet' href='content.css' type='text/css'>
-    <title>The Toad's Slimy Mudhole: Python freeware for Scale2x and Scale3x; PPM and PGM support; barycentric image interpolation; POV-Ray and other 3D, etc.</title>
+ <link rel='icon' href='vaba.svg' type='image/svg+xml'>
+ <link rel='author' href='mailto:ilyarazmanov@gmail.com'>
+ <link rel='canonical' href='https://dnyarri.github.io/index.html' />
+ <meta charset='utf-8' />
+ <meta name='author' content='Ilyich the Toad'>
+ <meta name='description' content='Python freeware for POV-Ray, Scale2x, Scale3x, Scale2xSFX, Scale2xSFX; PPM and PGM image support; barycentric image interpolation; batch processing with LibreOffice, ffmpeg, etc.'>
+ <meta name='keywords' content='Python, POVRay, Wavefront, Autodesk, stereolithography, Scale2x, Scale3x, Scale2xSFX, Scale3xSFX, AdvMAME2x, AdvMAME3x, batch, 3D, image, convert, freeware, 3D-print, conversion, LibreOffice, optivorbis'>
+ <meta name='robots' content='all'>
+ <meta name='google-site-verification' content='QktvPQafCXPocfm38M5eBb3bniwuaJJh6Bx7YDE4AgU' />
+ <meta name='yandex-verification' content='54351d4014245630' />
+ <link rel='stylesheet' href='toc.css' type='text/css'>
+ <link rel='stylesheet' href='content.css' type='text/css'>
+ <title>The Toad's Slimy Mudhole: Python freeware for Scale2x and Scale3x; PPM and PGM support; barycentric image interpolation; POV-Ray and other 3D, etc.</title>
 </head>
+
 <body>
-    <div class='leftarea'> <!-- Nav holder begin -->
-        <object type='text/html' data='toc.html' class='leftbar'></object>
-    </div>
-    <div class='content'> <!-- Content block begin -->
-        <h1 class='darkbg' title='Python implementations of Scale2x, Scale3x, Scale2xSFX and Scale2xSFX; PPM and PGM image support; barycentric image interpolation; POV-Ray and other 3D; PNG to ICO converter, and other stuff'>The Toad's Slimy Mudhole</h1>
-        <h2 class='lightbg'>where The Toad intercourses Python</h2>
-        <h3 class='darkbg'>Preamble</h3>
-        <div class='justborder lightbg cols2'>
-            <p>After closing <b>AmphiSoft plugins</b> project long ago in a universe far away The Toad of Great Mental Powers made a decision to implement some of spontaneous ideas, developed or implied, into something potentially easy to understand and hopefully simple to use by humans and other lesser species.</p><p>As an &laquo;easy to understand&raquo; mean of production Python was chosen (that was probably an unrecoverable mistake. Or may be not), as ideas regular ones like &laquo;what happens if we map image signal to something else&raquo; were used.</p><p>As a result, some Python projects described hereby were created, <a href='https://github.com/Dnyarri/'>shared on GitHub</a>, and <a href='https://gitflic.ru/user/dnyarri'>mirrored on Gitflic</a>, just in case. You know, cases happen.</p>
-            <p>All programs are completely free to download, use, and even modify in case you feel like improving them. Sharing your results is welcome; admiring, adoring and hailing The Toad of Great Mental Powers obligatory.</p>
-        </div>
-        <h3 class='darkbg'>Amble, i.e., the projects:</h3>
-        <h4 class='darkbg'>POV&#8209;Ray img2mesh</h4>
-        <div class='justborder lightbg' style='min-height: 254px;'><a href='img2mesh.html' title='Program for bitmap heigh field to 3D triangle mesh conversion'><img src='imgmesh/320/img2mesh.png' width='250' height='250' class='floatleft' alt='img2mesh' title='Example of img2mesh output rendering'></a>
-            <p>Python program <a href='img2mesh.html' title='Program for bitmap heigh field to 3D triangle mesh conversion' class='git'>img2mesh</a> is developed for converting 2D&nbsp;images into 3D&nbsp;mesh, primarily in <a href='https://www.povray.org/' title='POV-Ray high quality free 3D renderer' target='_blank'>POV&#8209;Ray</a> format (although Wavefront&nbsp;OBJ, stereolithography&nbsp;STL and Autodesk&nbsp;DXF are supported as well), so that bright 2D source pixels turns into high peaks on resulting 3D landscape - the brighter source image pixel, the higher 3D&nbsp;mesh node point is.</p>
-            <table title='Proceed to imp2mesh bitmap to 3D mesh converter page' cols='3' class='justborder lighter nobreak center floatright' style='cursor: pointer;'  onclick="document.location='img2mesh.html'">
-                <caption class='justborder lighter' style='caption-side: bottom; font-size: 10pt;'>Comparison of different geometry rendering</caption>
-                <thead style='display: table-header-group'>
-                <tr class='compare'>
-                    <th scope='col'><p class='small center'>Source map</p></th>
-                    <th scope='col'><p class='small center'>Geometry №3</p></th>
-                    <th scope='col'><p class='small center'>Geometry №4</p></th></tr>
-                </thead>
-                <tbody>
-                <tr style='vertical-align: center;'>
-                    <td><img src='imgmesh/01.png' width='64' height='64' alt='Source height map' title='Source height map'></td>
-                    <td><img src='imgmesh/30.png' width='85' height='103' alt='Example of old 3.0 geometry' title='Example of 3.0 geometry'></td>
-                    <td><img src='imgmesh/31.png' width='85' height='103' alt='Example of new 3.+ geometry' title='Example of new 4.0 geometry'></td>
-                </tr>
-                </tbody>
-            </table>
-            <p>Exported POV&#8209;Ray scene file contains everything necessary to be rendered right out of the box (camera, lights, texture), or may be edited later.</p>
-            <p>Other formats export is limited to 3D mesh object itself.</p>
-            <p><span class='red'><b>Update:</b></span> in version 4.32.28.18 main GUI completely rewritten, providing geometry mask preview, updated as you change geometry threshold setting, and thus greatly simplifying finding optimal threshold.</p>
-            <p><span class='red'>Previously on <b>img2mesh</b>:</span> In version 4.28.1.8 Geometry&nbsp;№4 introduced, eliminating glitches with sharp maps or non-manifold sides. <a href='img2mesh.html' title='Detailed description of img2mesh bitmap to 3D mesh converter'>🔽<i>Read more...</i></a></p>
-        </div>
-        <h4 class='darkbg'>POV&#8209;Ray Mosaic</h4>
-        <div class='justborder lightbg' style='min-height: 134px;'>
-            <a href='pov3zaika.html'><img src='3z/l.png' width='250' height='134' class='floatleft' alt='POV-Ray Mosaic' title='Example of 6³-Mosaic output rendering'></a>
-            <a href='pov4zaika.html'><img src='4z/r.png' width='246' height='134' class='floatright' alt='POV-Ray Mosaic' title='Example of 4⁴-Mosaic output rendering'></a>
-            <p>Currently project <a href='povzaika.html' title='Program converting 2D image into mosaic of 3D objects in POV-Ray format' class='git'>POV&#8209;Ray&nbsp;Mosaic</a> includes Python programs converting PNG or PPM image into <a href='https://www.povray.org/' title='POV-Ray high quality free 3D renderer' target='_blank'>POV&#8209;Ray</a> mosaic scene, containing main mosaic object, consisting of various objects - spheres, cylinders, boxes, prisms, <i>etc.</i> - colored after source image pixels.</p>
-            <p>POV&#8209;Ray Mosaic provide well structured output to simplify both whole mosaic object and component mosaic elements attributes change.</p>
-            <p>Rendered images are suitable for scrapbooks, posters, and other creative ways to entertain and/or annoy people.</p>
-            <p><span class='red'><b>Update:</b></span> Version&nbsp;1.33.29.9 includes numerous minor fixes and some GUI improvements. <a href='povzaika.html' title='Program converting 2D image into mosaic of 3D objects in POV-Ray format'>🔽<i>Read more...</i></a></p>
-        </div>
-        <h4 class='darkbg'>POV&#8209;Ray Thread</h4>
-        <div class='justborder lightbg' style='min-height: 134px;'>
-            <a href='povthread.html'><img src='thread/l.png' width='246' height='130' class='floatleft' alt='POV-Ray Thread' title='Example of Linen output rendering'></a>
-            <a href='povthread.html'><img src='thread/r.png' width='247' height='130' class='floatright' alt='POV-Ray Thread' title='Example of Linen output rendering'></a>
-            <p><a href='povthread.html' class='git' title='POV-Ray Thread simulator'>&laquo;Linen&raquo; and &laquo;Stitch&raquo;</a> are programs, which read pixels of source image and convert them into a complex 3D structure, simulating something textile and thread related, in <a href='https://www.povray.org/' title='POV-Ray high quality free 3D renderer' target='_blank'>POV&#8209;Ray</a> format.</p>
-            <p>Currently tabby/linen plain weave, and cross-stitching simulations are provided. Exported 3D structures are configurable regarding thread appearance and pattern distortions.</p>
-            <p><span class='red'><b>Update:</b></span> release&nbsp;1.34.10.1 includes filter version 4.34.10.1 which supports <b>multithreading</b>. When used under free-threaded Python, this filters shows speed multiplication directly proportional to physical CPU cores number. <a href='povthread.html'>🔽<i>Read more...</i></a></p>
-        </div>
-        <h4 class='darkbg'>PGM and PPM image files handling in pure Python</h4>
-        <div class='justborder lightbg'>
-            <a href='pypnm.html'  title='Pure Python PPM and PGM reading, displaying, and writing module'><img src='pypnm/alpha.png' width='137' height='192' class='floatright' alt='PyPNM' title='Example of simulating transparency display with PyPNM'></a>
-            <p><a href='pypnm.html'  title='Pure Python PPM and PGM reading, displaying, and writing module' class='git'>PyPNM</a> is a pure Python implementation of read/write functions for <b>Portable Gray Map</b> (<a href='https://netpbm.sourceforge.net/doc/pgm.html' target='_blank'>.pgm</a>) and <b>Portable Pixel Map</b> (<a href='https://netpbm.sourceforge.net/doc/ppm.html' target='_blank'>.ppm</a>) image formats. Well, due to format specifications <i>fluid</i> nature it's hard to say that PyPNM is fully compliant, but it was tested side by side with different software, and found to correctly read and understand even an edge cases. Needless to say that, unlike Pillow, it supports 16-bit PPMs and stuff.</p>
-            <p>Beside reading and writing PNM files, PyPNM provides a suitable facility for viewing image-like data by converting it on the fly to in-memory PNM bytes and serving it to Tkinter (see usage example on the right). For image data with transparency, PyPNM simulates a preview over chessboard pattern (like Photoshop and GIMP).</p>
-            <p><span class='red'><b>Update:</b></span> Versions 3.34.24.* include <b>multithreading support</b> for <span class='pre justborder lighter'>list2bin</span> function, providing speed proportional to number of CPUs when run under free-threaded Python. <a href='pypnm.html'  title='Pure Python PPM and PGM reading, displaying, and writing module'>🔽<i>Read more...</i></a></p>
-        </div>
-        <h4 class='darkbg'>Scale2x, Scale3x, Scale2xSFX and Scale3xSFX in pure Python</h4>
-        <div class='justborder lightbg' style='display: flow-root;'>
-            <a href='scalenx.html'><img src='imgscalenx/vissmall.png' height='200' width='257' alt='Visual ScaleNx rescaler' title='Visual ScaleNx rescaler running Scale3xSFX twice' class='floatright'></a>
-            <p><a href='scalenx.html' class='git' title='Scale2x, Scale3x, Scale2xSFX and Scale3xSFX image rescaling in pure Python'>ScaleNx</a> is a pure Python implementation of several <a href='https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms' target='_blank'>pixel art image scaling</a> algorithms, both widely used <b>Scale2x</b> and <b>Scale3x</b>, and rare but efficient <b>Scale2xSFX</b> and <b>Scale3xSFX</b>.</p>
-            <p>Main program for both single file and batch folder processing with suitable GUI is available, free and open source.</p>
-            <p><span class='red'><b>Update:</b></span> in release 26.10.1.312 VisualNxGUI.py got modular GUI for better screen space usage, and apparently was renamed to Scaler-Vi.py (and, surely, one of the way to force program start in this mode is using <span class='pre-nobr'>--makeup</span> command line switch).</p>
-            <p>Previously in ScaleNx: Versions 26.8.6.312&nbsp;(main) / 26.8.6.34&nbsp;(py34) result from further fine polishing of 2.30.12.312&nbsp;/&nbsp;2.30.12.34 which introduced speedup for low color images like scanned text. In ScaleNx version&nbsp;26.2.16.16 module export\import scheme generalized to facilitate even more ScaleNx usage for different software; in version&nbsp;25.11.15.1 one more visual shell VisualNxGUI.py was added to main branch; with 26.2.16.16 update its resource usage decreased and speed improved. <a href='scalenx.html'>🔽<i>Read more...</i></a></p>
-        </div>
-        <h4 class='darkbg'>Barycentric and bilinear image interpolation in pure Python</h4>
-        <div class='justborder lightbg'>
-            <table title='Proceed to bilinear and barycentric image interpolation page' cols='2' class='justborder lighter nobreak center floatright' style='cursor: pointer;'  onclick="document.location='imin.html'">
-                <caption class='justborder lighter' style='caption-side: bottom; font-size: 10pt;'>Comparison of bilinear and barycentric single pixel upscaling</caption>
-                <thead style='display: table-header-group'>
-                <tr class='compare'>
-                    <th scope='col'><p class='small center'>Bilinear</p></th>
-                    <th scope='col'><p class='small center'>Barycentric</p></th>
-                </tr>
-                </thead>
-                <tbody>
-                <tr style='vertical-align: center;'>
-                    <td><img src='imin/peak3bil.png' width='60' height='60' alt='Bilinear interpolation of a single black pixel over white background' title='Bilinear interpolation of a single black pixel over white background'></td>
-                    <td><img src='imin/peak3bar.png' width='60' height='60' alt='Barycentric interpolation of a single black pixel over white background' title='Barycentric interpolation of a single black pixel over white background'></td>
-                </tr>
-                </tbody>
-            </table>
-            <p><a href='imin.html'  title='Barycentric and bilinear image interpolation in pure Python' class='git'>ImIn</a> (standing for "<b>Im</b>age&nbsp;<b>In</b>terpolation", and not to be confused with imines or "I'm in!") is a pure Python implementation of bilinear and barycentric image interpolation in general, illustrated with some sample applications for image rescaling, rotation, or arbitrary distortions using these interpolation algorithms.</p>
-            <p>Main purposes of module creation were:</p>
-            <ul>
-                <li>testing barycentric image interpolation, which is missing in image editing programs like Photoshop;</li>
-                <li>and finally stop copying my code for bilinear interpolation from one program to another, and start copying a module.</li>
-            </ul>
-            <p>Since results of barycentric interpolation appeared to be interesting, and interpolation itself liable to speed optimization, the decision was made to share it with humans and lesser species as "request for comments" of a kind.</p>
-            <p>Note that this code is under development, and therefore subject to change if changes appear to result in improvement.</p>
-            <p><span class='red'><b>Update:</b></span> with version 26.11.7.7 "Objectable", <i>i.e.</i> class-based <b>imin</b> version, finally came to public release stage, and looks quite promising.</p>
-            <p>Previously, version 26.11.3.3 introduced <b>multithreading support</b>, providing dramatic speed increase under free-threaded (no-GIL) Python. <a href='imin.html'  title='Pure Python barycentric and bilinear image interpolation and transform (rescaling, rotation, displacement)'>🔽<i>Read more...</i></a></p>
-        </div>
-        <h4 class='darkbg'>Python batch files</h4>
-        <div class='justborder lightbg'>
-            <div class='floatright justborder' style='padding: 4px;'><a href='batch.html'><img src='batch/hex00.png' alt='Sample icon preview; icon made with PNG Sanctifier' title='Sample ReBoot icon preview'></a></div>
-            <p><a href='batch.html' title='Python scripts for ffmpeg, optivorbis, LibreOffice, folder NTFS compression, PNG to ICO conversion, etc.'>Some batch processing scripts</a> made for my personal regular use, like batch converting .RTFs to .DOCX, or .flac to .ogg, or something. May appear to be useful to others.</p>
-            <p>Note that this script collection is updated without a warning; sometimes scripts I personally consider obsolete get removed. But look at the bright side: survived scripts are guaranteed to be useful!</p>
-            <p><span class='red'><b>Update:</b></span> Added PNG Sanctifier, small program for assembling Windows ICO files from PNG files. Suitable for building your own icons for anything, from your programs to your favourite folders (via <span class='pre-nobr'>desktop.ini</span>). <a href='batch.html' title='Python scripts for ffmpeg, optivorbis, LibreOffice, folder NTFS compression, PNG to ICO conversion, etc.'>🔽<i>Read more...</i></a></p>
-        </div>
-    </div> <!-- Content block end -->
+ <div class='leftarea'> <!-- Nav holder begin -->
+  <object type='text/html' data='toc.html' class='leftbar'></object>
+ </div>
+ <div class='content'> <!-- Content block begin -->
+  <h1 class='darkbg' title='Python implementations of Scale2x, Scale3x, Scale2xSFX and Scale2xSFX; PPM and PGM image support; barycentric image interpolation; POV-Ray and other 3D; PNG to ICO converter, and other stuff'>The Toad's Slimy Mudhole</h1>
+  <h2 class='lightbg'>where The Toad intercourses Python</h2>
+  <h3 class='darkbg'>Preamble</h3>
+  <div class='justborder lightbg cols2'>
+   <p>After closing <b>AmphiSoft plugins</b> project long ago in a universe far away The Toad of Great Mental Powers made a decision to implement some of spontaneous ideas, developed or implied, into something potentially easy to understand and hopefully simple to use by humans and other lesser species.</p>
+   <p>As an &laquo;easy to understand&raquo; mean of production Python was chosen (that was probably an unrecoverable mistake. Or may be not), as ideas regular ones like &laquo;what happens if we map image signal to something else&raquo; were used.</p>
+   <p>As a result, some Python projects described hereby were created, <a href='https://github.com/Dnyarri/'>shared on GitHub</a>, and <a href='https://gitflic.ru/user/dnyarri'>mirrored on Gitflic</a>, just in case. You know, cases happen.</p>
+   <p>All programs are completely free to download, use, and even modify in case you feel like improving them. Sharing your results is welcome; admiring, adoring and hailing The Toad of Great Mental Powers obligatory.</p>
+  </div>
+  <h3 class='darkbg'>Amble, i.e., the projects:</h3>
+  <h4 class='darkbg'>POV&#8209;Ray img2mesh</h4>
+  <div class='justborder lightbg' style='min-height: 254px;'><a href='img2mesh.html' title='Program for bitmap heigh field to 3D triangle mesh conversion'><img src='imgmesh/320/img2mesh.png' width='250' height='250' class='floatleft' alt='img2mesh' title='Example of img2mesh output rendering'></a>
+   <p>Python program <a href='img2mesh.html' title='Program for bitmap heigh field to 3D triangle mesh conversion' class='git'>img2mesh</a> is developed for converting 2D&nbsp;images into 3D&nbsp;mesh, primarily in <a href='https://www.povray.org/' title='POV-Ray high quality free 3D renderer' target='_blank'>POV&#8209;Ray</a> format (although Wavefront&nbsp;OBJ, stereolithography&nbsp;STL and Autodesk&nbsp;DXF are supported as well), so that bright 2D source pixels turns into high peaks on resulting 3D landscape - the brighter source image pixel, the higher 3D&nbsp;mesh node point is.</p>
+   <table title='Proceed to imp2mesh bitmap to 3D mesh converter page' cols='3' class='justborder lighter nobreak center floatright' style='cursor: pointer;' onclick="document.location='img2mesh.html'">
+    <caption class='justborder lighter' style='caption-side: bottom; font-size: 10pt;'>Comparison of different geometry rendering</caption>
+    <thead style='display: table-header-group'>
+     <tr class='compare'>
+      <th scope='col'>
+       <p class='small center'>Source map</p>
+      </th>
+      <th scope='col'>
+       <p class='small center'>Geometry №3</p>
+      </th>
+      <th scope='col'>
+       <p class='small center'>Geometry №4</p>
+      </th>
+     </tr>
+    </thead>
+    <tbody>
+     <tr style='vertical-align: center;'>
+      <td><img src='imgmesh/01.png' width='64' height='64' alt='Source height map' title='Source height map'></td>
+      <td><img src='imgmesh/30.png' width='85' height='103' alt='Example of old 3.0 geometry' title='Example of 3.0 geometry'></td>
+      <td><img src='imgmesh/31.png' width='85' height='103' alt='Example of new 3.+ geometry' title='Example of new 4.0 geometry'></td>
+     </tr>
+    </tbody>
+   </table>
+   <p>Exported POV&#8209;Ray scene file contains everything necessary to be rendered right out of the box (camera, lights, texture), or may be edited later.</p>
+   <p>Other formats export is limited to 3D mesh object itself.</p>
+   <p><span class='red'><b>Update:</b></span> in version 4.32.28.18 main GUI completely rewritten, providing geometry mask preview, updated as you change geometry threshold setting, and thus greatly simplifying finding optimal threshold.</p>
+   <p><span class='red'>Previously on <b>img2mesh</b>:</span> In version 4.28.1.8 Geometry&nbsp;№4 introduced, eliminating glitches with sharp maps or non-manifold sides. <a href='img2mesh.html' title='Detailed description of img2mesh bitmap to 3D mesh converter'>🔽<i>Read more...</i></a></p>
+  </div>
+  <h4 class='darkbg'>POV&#8209;Ray Mosaic</h4>
+  <div class='justborder lightbg' style='min-height: 134px;'>
+   <a href='pov3zaika.html'><img src='3z/l.png' width='250' height='134' class='floatleft' alt='POV-Ray Mosaic' title='Example of 6³-Mosaic output rendering'></a>
+   <a href='pov4zaika.html'><img src='4z/r.png' width='246' height='134' class='floatright' alt='POV-Ray Mosaic' title='Example of 4⁴-Mosaic output rendering'></a>
+   <p>Currently project <a href='povzaika.html' title='Program converting 2D image into mosaic of 3D objects in POV-Ray format' class='git'>POV&#8209;Ray&nbsp;Mosaic</a> includes Python programs converting PNG or PPM image into <a href='https://www.povray.org/' title='POV-Ray high quality free 3D renderer' target='_blank'>POV&#8209;Ray</a> mosaic scene, containing main mosaic object, consisting of various objects - spheres, cylinders, boxes, prisms, <i>etc.</i> - colored after source image pixels.</p>
+   <p>POV&#8209;Ray Mosaic provide well structured output to simplify both whole mosaic object and component mosaic elements attributes change.</p>
+   <p>Rendered images are suitable for scrapbooks, posters, and other creative ways to entertain and/or annoy people.</p>
+   <p><span class='red'><b>Update:</b></span> Version&nbsp;1.33.29.9 includes numerous minor fixes and some GUI improvements. <a href='povzaika.html' title='Program converting 2D image into mosaic of 3D objects in POV-Ray format'>🔽<i>Read more...</i></a></p>
+  </div>
+  <h4 class='darkbg'>POV&#8209;Ray Thread</h4>
+  <div class='justborder lightbg' style='min-height: 134px;'>
+   <a href='povthread.html'><img src='thread/l.png' width='246' height='130' class='floatleft' alt='POV-Ray Thread' title='Example of Linen output rendering'></a>
+   <a href='povthread.html'><img src='thread/r.png' width='247' height='130' class='floatright' alt='POV-Ray Thread' title='Example of Linen output rendering'></a>
+   <p><a href='povthread.html' class='git' title='POV-Ray Thread simulator'>&laquo;Linen&raquo; and &laquo;Stitch&raquo;</a> are programs, which read pixels of source image and convert them into a complex 3D structure, simulating something textile and thread related, in <a href='https://www.povray.org/' title='POV-Ray high quality free 3D renderer' target='_blank'>POV&#8209;Ray</a> format.</p>
+   <p>Currently tabby/linen plain weave, and cross-stitching simulations are provided. Exported 3D structures are configurable regarding thread appearance and pattern distortions.</p>
+   <p><span class='red'><b>Update:</b></span> release&nbsp;1.34.10.1 includes filter version 4.34.10.1 which supports <b>multithreading</b>. When used under free-threaded Python, this filters shows speed multiplication directly proportional to physical CPU cores number. <a href='povthread.html'>🔽<i>Read more...</i></a></p>
+  </div>
+  <h4 class='darkbg'>PGM and PPM image files handling in pure Python</h4>
+  <div class='justborder lightbg'>
+   <a href='pypnm.html' title='Pure Python PPM and PGM reading, displaying, and writing module'><img src='pypnm/alpha.png' width='137' height='192' class='floatright' alt='PyPNM' title='Example of simulating transparency display with PyPNM'></a>
+   <p><a href='pypnm.html' title='Pure Python PPM and PGM reading, displaying, and writing module' class='git'>PyPNM</a> is a pure Python implementation of read/write functions for <b>Portable Gray Map</b> (<a href='https://netpbm.sourceforge.net/doc/pgm.html' target='_blank'>.pgm</a>) and <b>Portable Pixel Map</b> (<a href='https://netpbm.sourceforge.net/doc/ppm.html' target='_blank'>.ppm</a>) image formats. Well, due to format specifications <i>fluid</i> nature it's hard to say that PyPNM is fully compliant, but it was tested side by side with different software, and found to correctly read and understand even an edge cases. Needless to say that, unlike Pillow, it supports 16-bit PPMs and stuff.</p>
+   <p>Beside reading and writing PNM files, PyPNM provides a suitable facility for viewing image-like data by converting it on the fly to in-memory PNM bytes and serving it to Tkinter (see usage example on the right). For image data with transparency, PyPNM simulates a preview over chessboard pattern (like Photoshop and GIMP).</p>
+   <p><span class='red'><b>Update:</b></span> Versions 3.34.24.* include <b>multithreading support</b> for <span class='pre justborder lighter'>list2bin</span> function, providing speed proportional to number of CPUs when run under free-threaded Python. <a href='pypnm.html' title='Pure Python PPM and PGM reading, displaying, and writing module'>🔽<i>Read more...</i></a></p>
+  </div>
+  <h4 class='darkbg'>Scale2x, Scale3x, Scale2xSFX and Scale3xSFX in pure Python</h4>
+  <div class='justborder lightbg' style='display: flow-root;'>
+   <a href='scalenx.html'><img src='imgscalenx/vissmall.png' height='200' width='257' alt='Visual ScaleNx rescaler' title='Visual ScaleNx rescaler running Scale3xSFX twice' class='floatright'></a>
+   <p><a href='scalenx.html' class='git' title='Scale2x, Scale3x, Scale2xSFX and Scale3xSFX image rescaling in pure Python'>ScaleNx</a> is a pure Python implementation of several <a href='https://en.wikipedia.org/wiki/Pixel-art_scaling_algorithms' target='_blank'>pixel art image scaling</a> algorithms, both widely used <b>Scale2x</b> and <b>Scale3x</b>, and rare but efficient <b>Scale2xSFX</b> and <b>Scale3xSFX</b>.</p>
+   <p>Main program for both single file and batch folder processing with suitable GUI is available, free and open source.</p>
+   <p><span class='red'><b>Update:</b></span> in release 26.10.1.312 VisualNxGUI.py got modular GUI for better screen space usage, and apparently was renamed to Scaler-Vi.py (and, surely, one of the way to force program start in this mode is using <span class='pre-nobr'>--makeup</span> command line switch).</p>
+   <p>Previously in ScaleNx: Versions 26.8.6.312&nbsp;(main) / 26.8.6.34&nbsp;(py34) result from further fine polishing of 2.30.12.312&nbsp;/&nbsp;2.30.12.34 which introduced speedup for low color images like scanned text. In ScaleNx version&nbsp;26.2.16.16 module export\import scheme generalized to facilitate even more ScaleNx usage for different software; in version&nbsp;25.11.15.1 one more visual shell VisualNxGUI.py was added to main branch; with 26.2.16.16 update its resource usage decreased and speed improved. <a href='scalenx.html'>🔽<i>Read more...</i></a></p>
+  </div>
+  <h4 class='darkbg'>Barycentric and bilinear image interpolation in pure Python</h4>
+  <div class='justborder lightbg'>
+   <table title='Proceed to bilinear and barycentric image interpolation page' cols='2' class='justborder lighter nobreak center floatright' style='cursor: pointer;' onclick="document.location='imin.html'">
+    <caption class='justborder lighter' style='caption-side: bottom; font-size: 10pt;'>Comparison of bilinear and barycentric single pixel upscaling</caption>
+    <thead style='display: table-header-group'>
+     <tr class='compare'>
+      <th scope='col'>
+       <p class='small center'>Bilinear</p>
+      </th>
+      <th scope='col'>
+       <p class='small center'>Barycentric</p>
+      </th>
+     </tr>
+    </thead>
+    <tbody>
+     <tr style='vertical-align: center;'>
+      <td><img src='imin/peak3bil.png' width='60' height='60' alt='Bilinear interpolation of a single black pixel over white background' title='Bilinear interpolation of a single black pixel over white background'></td>
+      <td><img src='imin/peak3bar.png' width='60' height='60' alt='Barycentric interpolation of a single black pixel over white background' title='Barycentric interpolation of a single black pixel over white background'></td>
+     </tr>
+    </tbody>
+   </table>
+   <p><a href='imin.html' title='Barycentric and bilinear image interpolation in pure Python' class='git'>ImIn</a> (standing for "<b>Im</b>age&nbsp;<b>In</b>terpolation", and not to be confused with imines or "I'm in!") is a pure Python implementation of bilinear and barycentric image interpolation in general, illustrated with some sample applications for image rescaling, rotation, or arbitrary distortions using these interpolation algorithms.</p>
+   <p>Main purposes of module creation were:</p>
+   <ul>
+    <li>testing barycentric image interpolation, which is missing in image editing programs like Photoshop;</li>
+    <li>and finally stop copying my code for bilinear interpolation from one program to another, and start copying a module.</li>
+   </ul>
+   <p>Since results of barycentric interpolation appeared to be interesting, and interpolation itself liable to speed optimization, the decision was made to share it with humans and lesser species as "request for comments" of a kind.</p>
+   <p>Note that this code is under development, and therefore subject to change if changes appear to result in improvement.</p>
+   <p><span class='red'><b>Update:</b></span> with version 26.11.7.7 "Objectable", <i>i.e.</i> class-based <b>imin</b> version, finally came to public release stage, and looks quite promising.</p>
+   <p>Previously, version 26.11.3.3 introduced <b>multithreading support</b>, providing dramatic speed increase under free-threaded (no-GIL) Python. <a href='imin.html' title='Pure Python barycentric and bilinear image interpolation and transform (rescaling, rotation, displacement)'>🔽<i>Read more...</i></a></p>
+  </div>
+  <h4 class='darkbg'>Python batch files</h4>
+  <div class='justborder lightbg'>
+   <div class='floatright justborder' style='padding: 4px;'><a href='batch.html'><img src='batch/hex00.png' alt='Sample icon preview; icon made with PNG Sanctifier' title='Sample ReBoot icon preview'></a></div>
+   <p><a href='batch.html' title='Python scripts for ffmpeg, optivorbis, LibreOffice, folder NTFS compression, PNG to ICO conversion, etc.'>Some batch processing scripts</a> made for my personal regular use, like batch converting .RTFs to .DOCX, or .flac to .ogg, or something. May appear to be useful to others.</p>
+   <p>Note that this script collection is updated without a warning; sometimes scripts I personally consider obsolete get removed. But look at the bright side: survived scripts are guaranteed to be useful!</p>
+   <p><span class='red'><b>Update:</b></span> Added PNG Sanctifier, small program for assembling Windows ICO files from PNG files. Suitable for building your own icons for anything, from your programs to your favourite folders (via <span class='pre-nobr'>desktop.ini</span>). <a href='batch.html' title='Python scripts for ffmpeg, optivorbis, LibreOffice, folder NTFS compression, PNG to ICO conversion, etc.'>🔽<i>Read more...</i></a></p>
+  </div>
+ </div> <!-- Content block end -->
 </body>
+
 </html>
