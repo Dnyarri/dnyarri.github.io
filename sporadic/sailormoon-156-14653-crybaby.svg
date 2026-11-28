@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg version="1.1" x="0px" y="0px" width="550" height="256" viewBox="0 0 550 256" enable-background="new 0 0 595.275 841.89" xml:space="preserve" id="svg142" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<title id="title1">Crybaby</title>
+<defs id="defs142">
+<linearGradient id="linearGradient85">
+<stop style="stop-color:#fed4c8;stop-opacity:1;" offset="0" id="stop85"/>
+<stop style="stop-color:#f09e86;stop-opacity:1;" offset="1" id="stop86"/>
+</linearGradient>
+<linearGradient xlink:href="#linearGradient85" id="linearGradient147" x1="0" y1="256" x2="0" y2="0" gradientUnits="userSpaceOnUse"/>
+</defs>
+<rect style="fill:url(#linearGradient147);stroke-width:0" id="rect147" width="550" height="256" x="0" y="0"/>
+<g id="Eyeball" transform="matrix(0.75342466,0,0,0.75294118,41.445985,-199.88595)" style="stroke-width:1">
+<g id="g134" style="stroke-width:1">
+<ellipse fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" stroke="#1a171b" stroke-miterlimit="4" cx="127" cy="437.39001" rx="139" ry="158.327" id="ellipse128" style="stroke-width:1"/>
+<ellipse fill-rule="evenodd" clip-rule="evenodd" fill="#204080" stroke="#1a171b" stroke-miterlimit="4" cx="127" cy="437.39001" rx="113.979" ry="129.827" id="ellipse129" style="stroke-width:1"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#1a171b" stroke="#1a171b" stroke-width="2" stroke-miterlimit="4" cx="134.541" cy="453.69299" r="42.52" id="circle129"/>
+<g id="g132" style="stroke-width:1">
+<path fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" d="M 203.117,569.89 C 181.252,586.22 155.1,595.716 127,595.716 c -28.1,0 -54.252,-9.496 -76.117,-25.826" id="path129"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="70.75" y1="582.89001" x2="64" y2="587.76501" id="line129"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="106.75" y1="594.76501" x2="105.875" y2="600.26501" id="line130"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="170.5" y1="588.26501" x2="173.25" y2="593.76501" id="line131"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="186.25" y1="581.64001" x2="189.75" y2="586.64001" id="line132"/>
+</g>
+<g id="g133" style="stroke-width:1">
+<path fill="none" stroke="#1a171b" stroke-width="10" stroke-miterlimit="4" d="m -14.604,471.958 c -2.119,-11.145 -3.235,-22.709 -3.235,-34.568 0,-90.415 64.846,-163.708 144.839,-163.708 44.783,0 84.819,22.972 111.388,59.059" id="path132" style="stroke-linecap:round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="8" stroke-linecap="round" stroke-miterlimit="4" d="m 7.5,342.14 c -11.405,-6.104 -19.738,-12.105 -25,-18" id="path133"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="8" stroke-linecap="round" stroke-miterlimit="4" d="m -11.493195,392.54596 c -12.779498,-2.00432 -22.624671,-4.92381 -29.535478,-8.75532" id="path143"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="8" stroke-linecap="round" stroke-miterlimit="4" d="m -19.613032,431.81439 c -12.807677,1.81557 -23.076266,1.89885 -30.804808,0.25284" id="path144"/>
+</g>
+</g>
+<g id="g139" style="stroke-width:1">
+<ellipse fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" stroke="#1a171b" stroke-miterlimit="4" cx="491.50699" cy="437.39001" rx="139" ry="158.327" id="ellipse134" style="stroke-width:1"/>
+<ellipse fill-rule="evenodd" clip-rule="evenodd" fill="#204080" stroke="#1a171b" stroke-miterlimit="4" cx="491.50699" cy="437.39001" rx="113.979" ry="129.827" id="ellipse135" style="stroke-width:1"/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#1a171b" stroke="#1a171b" stroke-width="2" stroke-miterlimit="4" cx="483.966" cy="453.69299" r="42.52" id="circle135"/>
+<g id="g138" style="stroke-width:1">
+<path fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" d="m 415.39,569.89 c 21.865,16.33 48.018,25.826 76.117,25.826 28.099,0 54.252,-9.496 76.117,-25.826" id="path135"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="547.75702" y1="582.89001" x2="554.50702" y2="587.76501" id="line135"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="511.75699" y1="594.76501" x2="512.63202" y2="600.26501" id="line136"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="448.00699" y1="588.26501" x2="445.25699" y2="593.76501" id="line137"/>
+<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="2" stroke-linecap="round" stroke-miterlimit="4" x1="432.25699" y1="581.64001" x2="428.75699" y2="586.64001" id="line138"/>
+</g>
+<path fill="none" stroke="#1a171b" stroke-width="10" stroke-miterlimit="4" d="m 633.11,471.958 c 2.119,-11.145 3.235,-22.709 3.235,-34.568 0,-90.415 -64.846,-163.708 -144.839,-163.708 -44.783,0 -84.819,22.972 -111.387,59.059" id="path138" style="stroke-linecap:round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="8" stroke-linecap="round" stroke-miterlimit="4" d="m 618.72821,344.90297 c 10.70701,-7.25899 18.36947,-14.09548 22.98868,-20.50661" id="path145"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="8" stroke-linecap="round" stroke-miterlimit="4" d="m 636.79208,390.97836 c 12.25183,-4.15038 21.45637,-8.7031 27.61413,-13.65504" id="path146"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#1a171b" stroke-width="8" stroke-linecap="round" stroke-miterlimit="4" d="m 640.71471,439.84253 c 12.81234,-1.78238 22.70667,-4.53069 29.68288,-8.24176" id="path147"/>
+</g>
+</g>
+<g id="g147" transform="matrix(0.75342466,0,0,0.75294118,41.445985,-199.88595)" style="stroke-width:1">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" stroke="#1a171b" stroke-width="1" stroke-miterlimit="4" d="m 96.273,453.694 c 0,-15.74 9.503,-29.261 23.085,-35.138 4.051,-1.752 6.683,12.14 6.683,12.14 l -13.673,32.43 c 0,-10e-4 -16.095,0.211 -16.095,-9.432 z m 71.027,-19.79 c 3.496,5.773 5.509,12.547 5.509,19.79 0,8.997 -3.105,17.27 -8.303,23.804 -3.5,4.4 -12.289,-2.148 -12.289,-2.148 l 2.421,-40.95 c 0,-10e-4 9.67,-5.44 12.662,-0.496 z m -4.549,113.878 c 17.006,-23.118 26.139,-40.801 43.568,-102.246 5.654,-19.931 30.72,30.685 23.67,47.565 -12.775,30.587 -35.748,54.575 -63.906,66.282 -3.191,1.327 -3.332,-11.601 -3.332,-11.601 z M 38.4,477.493 c 25.767,26.336 50.234,48.059 73.401,65.167 10.193,7.527 -2.357,23.396 -10.668,21.199 C 71.86,556.122 46.91,535.539 31.112,507.607 21.862,491.25 30.418,469.334 38.4,477.493 Z M 201.277,367.291 C 137.548,390.725 82.173,422.32 35.157,462.074 29.448,466.901 13.021,451.173 13.021,437.39 13.021,365.687 64.05,307.563 127,307.563 c 26.366,0 50.642,10.197 69.952,27.318 8.433,7.477 10.219,30.243 4.325,32.41 z" id="path139"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" stroke="#1a171b" stroke-width="1" stroke-miterlimit="4" d="m 446.273,453.694 c 0,-15.74 9.503,-29.261 23.085,-35.138 4.051,-1.752 6.683,12.14 6.683,12.14 l -13.673,32.43 c 0,-10e-4 -16.095,0.211 -16.095,-9.432 z m 71.027,-19.79 c 3.496,5.773 5.509,12.547 5.509,19.79 0,8.997 -3.105,17.27 -8.302,23.804 -3.501,4.4 -12.29,-2.148 -12.29,-2.148 l 2.421,-40.95 c 0,-10e-4 9.67,-5.44 12.662,-0.496 z m 10.451,113.878 c 17.006,-23.118 26.139,-40.801 43.568,-102.246 5.654,-19.931 30.72,30.685 23.67,47.565 -12.775,30.587 -35.748,54.575 -63.906,66.282 -3.191,1.327 -3.332,-11.601 -3.332,-11.601 z M 403.4,477.493 c 25.767,26.336 50.234,48.059 73.401,65.167 10.193,7.527 -2.357,23.396 -10.668,21.199 -29.273,-7.737 -54.223,-28.32 -70.021,-56.252 -9.25,-16.357 -0.694,-38.273 7.288,-30.114 z M 566.277,367.291 c -63.729,23.434 -119.104,55.029 -166.12,94.783 -5.709,4.827 -22.136,-10.901 -22.136,-24.684 0,-71.703 51.029,-129.827 113.979,-129.827 26.366,0 50.642,10.197 69.952,27.318 8.433,7.477 10.219,30.243 4.325,32.41 z" id="path140"/>
+<animate attributeName="opacity" values="0;1;0" dur="0.25s" repeatCount="indefinite" calcMode="discrete"/>
+</g>
+<g id="g148" transform="matrix(0.75342466,0,0,0.75294118,41.445985,-199.88595)" style="stroke-width:1">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" stroke="#1a171b" stroke-width="1" stroke-miterlimit="4" d="m 167.239,548.625 c 0,0 22.169,-50.447 34.261,-88.234 4,-12.5 31.53,15.182 28.5,31 -6.162,32.164 -29.858,50.981 -56.477,64.555 -3.467,1.766 -6.284,-7.321 -6.284,-7.321 z M 60,493.39 c 18.252,14.373 40.5,31 60,39.5 14.676,6.396 -9.533,33.462 -19.104,30.907 C 82.304,558.835 65.465,548.688 51.619,534.771 36,504.89 46.592,482.832 60,493.39 Z M 197.284,353.582 C 132.003,389.327 78.211,428.399 35.91,470.794 30.878,475.837 13.021,454.603 13.021,437.39 13.021,365.687 64.05,307.563 127,307.563 c 25.382,0 48.824,9.449 67.767,25.428 5.096,4.3 6.392,18.468 2.517,20.591 z M 96.273,453.694 c 0,-10.38 4.133,-19.796 10.843,-26.688 3.038,-3.122 9.399,7.928 9.399,7.928 l -2.882,38.895 c 0,0 -9.073,4.263 -11.883,-0.393 -3.476,-5.765 -5.477,-12.52 -5.477,-19.742 z m 76.536,0 c 0,21.135 -17.133,38.268 -38.268,38.268 -1.86,0 1.722,-12.218 1.722,-12.218 l 24.254,-39.845 c 0,0 12.292,5.491 12.292,13.795 z" id="path141"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff" stroke="#1a171b" stroke-width="1" stroke-miterlimit="4" d="m 532.282,548.625 c 0,0 22.169,-50.447 34.261,-88.234 4,-12.5 31.53,15.182 28.5,31 -6.162,32.164 -29.857,50.981 -56.477,64.555 -3.466,1.766 -6.284,-7.321 -6.284,-7.321 z M 425.043,493.39 c 18.252,14.373 40.5,31 60,39.5 14.676,6.396 -9.532,33.462 -19.104,30.907 -18.592,-4.962 -35.43,-15.109 -49.277,-29.026 -15.619,-29.881 -5.027,-51.939 8.381,-41.381 z M 562.28,353.582 c -65.281,35.745 -119.073,74.817 -161.374,117.213 -5.032,5.043 -22.889,-16.191 -22.889,-33.404 0,-71.703 51.029,-129.827 113.979,-129.827 25.382,0 48.825,9.449 67.767,25.428 5.097,4.299 6.392,18.467 2.517,20.59 z M 446.316,453.694 c 0,-10.38 4.133,-19.796 10.843,-26.688 3.038,-3.122 9.899,7.928 9.899,7.928 l -2.882,38.895 c 0,0 -9.073,4.263 -11.882,-0.393 -3.477,-5.765 -5.978,-12.52 -5.978,-19.742 z m 76.536,0 c 0,21.135 -17.133,38.268 -38.268,38.268 -1.86,0 1.722,-12.218 1.722,-12.218 l 24.254,-39.845 c 0,0 12.292,5.491 12.292,13.795 z" id="path142"/>
+<animate attributeName="opacity" values="1;0;1" dur="0.25s" repeatCount="indefinite" calcMode="discrete"/>
+</g>
+<metadata id="metadata1">
+<rdf:RDF>
+<cc:Work rdf:about="">
+<dc:title>Crybaby</dc:title>
+<dc:creator>
+<cc:Agent>
+<dc:title>Ilyich the Toad</dc:title>
+</cc:Agent>
+</dc:creator>
+<dc:publisher>
+<cc:Agent>
+<dc:title>Ilyich the Toad</dc:title>
+</cc:Agent>
+</dc:publisher>
+<dc:source>Sailor Moon Super S e29 (156) frame 14653</dc:source>
+<dc:description>Part of Sailor Moon Super S e29 (156) frame 14653 redrawn manually.</dc:description>
+<dc:subject>
+<rdf:Bag>
+<rdf:li>Sailor Moon</rdf:li>
+<rdf:li>Sailor Moon Super S</rdf:li>
+<rdf:li>sailormoon</rdf:li>
+<rdf:li>https://dnyarri.github.io</rdf:li>
+<rdf:li>https://the-toad.livejournal.com</rdf:li>
+</rdf:Bag>
+</dc:subject>
+</cc:Work>
+</rdf:RDF>
+</metadata>
+</svg>
