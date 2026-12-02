@@ -1,0 +1,127 @@
+<svg x="0px" y="0px" width="auto" height="100%" viewBox="0 0 250 256" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+ <title>Глаз в пустыне выражает своё сочувствие заболевшей</title>
+ <style type="text/css">svg {shape-rendering: geometricPrecision;}
+path {shape-rendering: geometricPrecision;}
+line {shape-rendering: geometricPrecision;}
+circle {shape-rendering: geometricPrecision;}
+ellipse {shape-rendering: geometricPrecision;}
+.st0 {
+fill-rule: evenodd;
+clip-rule: evenodd;
+fill: none;
+stroke: black;
+stroke-width: 6;
+stroke-linecap: round;
+stroke-miterlimit: 3;}
+.st1 {fill: white;
+stroke: black;
+stroke-width: 2;
+stroke-miterlimit: 3;}
+.st2 {fill: none;
+stroke: black;
+stroke-width: 4;
+stroke-linecap: round;
+stroke-linejoin: round;
+stroke-miterlimit: 3;}
+.st3 {fill-rule: evenodd;
+clip-rule: evenodd;
+fill: none;
+stroke: black;
+stroke-width: 2;
+stroke-linecap: round;
+stroke-miterlimit: 3;}
+.st4 {fill-rule: evenodd;
+clip-rule: evenodd;
+fill: black;
+stroke: black;
+stroke-width: 2;
+stroke-miterlimit: 3;}
+.st5 {
+fill-rule: evenodd;
+clip-rule: evenodd;
+fill: white;
+stroke: black;
+stroke-width: 1;
+stroke-miterlimit: 3;}
+.st6 {
+fill: white;
+stroke-width: 1}
+.st8 {fill: none;
+stroke: black;
+stroke-width: 8;
+stroke-linecap: round;
+stroke-linejoin: round;
+stroke-miterlimit: 3;}
+.st9 {fill-rule: evenodd;
+clip-rule: evenodd;
+fill: rgba(32, 64, 128, 1);
+stroke: black;
+stroke-width: 1;
+stroke-miterlimit: 3;
+}</style>
+ <rect width="250" height="256" rx="8" ry="8" style="fill:rgba(254, 212, 200, 1);" paint-order="fill" vector-effect="non-scaling-stroke" id="Background"/>
+ <g id="Eyeball" transform="matrix(0.76673152,0,0,0.76854602,-13.54584,-10.856129)">
+  <ellipse class="st5" cx="203.16699" cy="181.8335" rx="139" ry="158.32617" id="ellipse127"/>
+  <ellipse class="st9" cx="203.16748" cy="181.8335" rx="113.979" ry="129.82715" id="ellipse128"/>
+  <circle class="st4" cx="210.70801" cy="198.13623" r="42.519531" id="circle128"/>
+ </g>
+ <g id="Brows" transform="matrix(0.76673152,0,0,0.76854602,-13.54584,-10.856129)">
+  <g id="g131">
+   <path class="st2" d="m 279.28418,314.3335 c -21.86523,16.33007 -48.01758,25.82714 -76.11719,25.82714 -28.09961,0 -54.25195,-9.49707 -76.11719,-25.82714" id="path128"/>
+   <line class="st3" x1="146.91699" y1="327.3335" x2="140.16699" y2="332.2085" id="line128"/>
+   <line class="st3" x1="182.91699" y1="339.2085" x2="182.04199" y2="344.7085" id="line129"/>
+   <line class="st3" x1="246.66699" y1="332.7085" x2="249.41699" y2="338.2085" id="line130"/>
+   <line class="st3" x1="262.41699" y1="326.0835" x2="265.91699" y2="331.0835" id="line131"/>
+  </g>
+  <g id="g134">
+   <path class="st8" d="m 61.563477,216.40186 c -2.119141,-11.14356 -3.234375,-22.70899 -3.234375,-34.56836 0,-90.414555 64.844728,-163.708012 144.837888,-163.708012 44.78418,0 84.82031,22.972168 111.3877,59.059571" id="path131"/>
+   <path class="st0" d="m 56.666992,177.3335 c -13.402344,2 -25.40332,2 -36,0" id="path132"/>
+   <path class="st0" d="m 62.666992,135.8335 c -14.139648,-2.87696 -25.472656,-7.20996 -34,-13" id="path133"/>
+   <path class="st0" d="m 83.666992,86.583496 c -11.404297,-6.104492 -19.738281,-12.104492 -25,-18" id="path134"/>
+  </g>
+ </g>
+ <g id="Pupil_14653" transform="matrix(0.76673152,0,0,0.76854602,-13.54584,-10.856129)">
+  <path class="st1" d="m 295.33691 105.44287 c -79.23632 26.61377 -146.16113 65.25391 -200.769527 115.91699 -3.493164 -12.46289 -5.378907 -25.74414 -5.378907 -39.52636 0 -71.70264 51.029294 -129.827152 113.978514 -129.827152 37.88086 0 71.44531 21.047851 92.16992 53.436522 z" id="path135">
+   <animate attributeName="d" dur="3.1s" repeatCount="indefinite" calcMode="linear" keyTimes="0; 0.5; 1" values="m 295.33691 105.44287 c -79.23632 26.61377 -146.16113 65.25391 -200.769527 115.91699 -3.493164 -12.46289 -5.378907 -25.74414 -5.378907 -39.52636 0 -71.70264 51.029294 -129.827152 113.978514 -129.827152 37.88086 0 71.44531 21.047851 92.16992 53.436522 z; M 285.19727 91.694824 C 206.66895 133.34912 144.0918 179.62158 97.469726 230.5083 c -5.34082 -15.03223 -8.28125 -31.46191 -8.28125 -48.6748 0 -71.70264 51.029294 -129.827152 113.978514 -129.827152 32.21192 0 61.30176 15.219238 82.03028 39.688476 z; m 295.33691 105.44287 c -79.23632 26.61377 -146.16113 65.25391 -200.769527 115.91699 -3.493164 -12.46289 -5.378907 -25.74414 -5.378907 -39.52636 0 -71.70264 51.029294 -129.827152 113.978514 -129.827152 37.88086 0 71.44531 21.047851 92.16992 53.436522 z"></animate>
+  </path>
+  <path class="st1" d="M 89.910156 196.521 220.13921 310.1465 c -5.60301 1.04299 -11.27684 1.48187 -16.97222 1.51317 -58.58887 0 -106.852537 -50.35156 -113.256834 -115.13867 z" id="path136">
+   <animate attributeName="d" dur="2.3s" repeatCount="indefinite" calcMode="linear" keyTimes="0; 0.5; 1" values="M 89.910156 196.521 220.13921 310.1465 c -5.60301 1.04299 -11.27684 1.48187 -16.97222 1.51317 -58.58887 0 -106.852537 -50.35156 -113.256834 -115.13867 z; m 92.280273 211.9917 144.585937 93.90039 c -10.65039 3.74902 -21.96777 5.76758 -33.69922 5.76758 -53.83398 0 -98.95019 -42.50977 -110.886717 -99.66797 z; M 89.910156 196.521 220.13921 310.1465 c -5.60301 1.04299 -11.27684 1.48187 -16.97222 1.51317 -58.58887 0 -106.852537 -50.35156 -113.256834 -115.13867 z"></animate>
+  </path>
+  <path class="st1" d="M 232.48242,307.32568 307.8623,130.42529 c 5.97364,15.76465 9.28418,33.14551 9.28418,51.40821 0,60.1582 -35.92089,110.75781 -84.66406,125.49218 z" id="path137">
+   <animate attributeName="d" dur="2.1s" repeatCount="indefinite" calcMode="linear" keyTimes="0; 0.5; 1" values="M 232.48242,307.32568 307.8623,130.42529 c 5.97364,15.76465 9.28418,33.14551 9.28418,51.40821 0,60.1582 -35.92089,110.75781 -84.66406,125.49218 z; m 239.02441,305.10498 66.05371,-181.47656 c 7.72168,17.50683 12.06836,37.27734 12.06836,58.20508 0,57.43261 -32.74023,106.15429 -78.12207,123.27148 z; M 232.48242,307.32568 307.8623,130.42529 c 5.97364,15.76465 9.28418,33.14551 9.28418,51.40821 0,60.1582 -35.92089,110.75781 -84.66406,125.49218 z"></animate>
+  </path>
+  <path class="st6" d="m 172.44043 198.13721 c 0 -20.43506 16.01758 -37.12891 36.18262 -38.21143 l -26.72852 63.39502 c -5.88672 -6.72949 -9.4541 -15.54004 -9.4541 -25.18359 z" id="path138">
+   <animate attributeName="d" dur="1.5s" repeatCount="indefinite" calcMode="linear" keyTimes="0; 0.5; 1" values="m 172.44043 198.13721 c 0 -20.43506 16.01758 -37.12891 36.18262 -38.21143 l -26.72852 63.39502 c -5.88672 -6.72949 -9.4541 -15.54004 -9.4541 -25.18359 z; m 172.44043 198.13721 c 0 -15.0791 8.72266 -28.12207 21.39746 -34.35742 l -4.87793 65.84863 c -9.98047 -6.90625 -16.51953 -18.43457 -16.51953 -31.49121 z; m 172.44043 198.13721 c 0 -20.43506 16.01758 -37.12891 36.18262 -38.21143 l -26.72852 63.39502 c -5.88672 -6.72949 -9.4541 -15.54004 -9.4541 -25.18359 z"></animate>
+  </path>
+  <path class="st6" d="m 231.56152 166.04541 c 10.4834 6.82617 17.41407 18.64941 17.41407 32.0918 0 15.05761 -8.69629 28.08398 -21.34082 34.33008 z" id="path139">
+   <animate attributeName="d" dur="1.9s" repeatCount="indefinite" calcMode="linear" keyTimes="0; 0.5; 1" values="m 231.56152 166.04541 c 10.4834 6.82617 17.41407 18.64941 17.41407 32.0918 0 15.05761 -8.69629 28.08398 -21.34082 34.33008 z; m 241.83691 175.87549 c 9.54973 13.32853 9.50881 31.39631 -0.11493 44.68445 -9.86664 13.62353 -25.23472 17.07221 -36.49151 15.45617 z; m 231.56152 166.04541 c 10.4834 6.82617 17.41407 18.64941 17.41407 32.0918 0 15.05761 -8.69629 28.08398 -21.34082 34.33008 z"></animate>
+  </path>
+ </g>
+ <metadata>
+  <rdf:RDF>
+   <cc:Work rdf:about="">
+    <dc:title>Глаз в пустыне</dc:title>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Ilyich the Toad</dc:title>
+     </cc:Agent>
+    </dc:creator>
+    <dc:publisher>
+     <cc:Agent>
+      <dc:title>Ilyich the Toad</dc:title>
+     </cc:Agent>
+    </dc:publisher>
+    <dc:subject>
+     <rdf:Bag>
+      <rdf:li>анимация</rdf:li>
+      <rdf:li>морфинг</rdf:li>
+      <rdf:li>animation</rdf:li>
+      <rdf:li>morphing</rdf:li>
+      <rdf:li>https://dnyarri.github.io</rdf:li>
+     </rdf:Bag>
+    </dc:subject>
+    <dc:description>Эксперимент по части анимации SVG посредством морфинга.</dc:description>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+</svg>
