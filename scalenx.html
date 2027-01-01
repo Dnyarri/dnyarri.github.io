@@ -91,7 +91,7 @@
    </table>
   </div>
   <div class='justborder lightbg'>
-   <p><b>For Windows users</b>, <a href='https://github.com/Dnyarri/PixelArtScaling/releases/latest' title='ScaleNx module and main program for single image and batch image rescaling, latest release, including compiled .exe files'>compiled <span class='git'>ScaleNxGUI64.exe</span> for Windows&nbsp;10 64&#8209;bit and <span class='git'>ScaleNxGUI32.exe</span> for Windows&nbsp;XP 32&#8209;bit are available for download at newest release page</a>; what as to other platforms, since the program is pure Python and quite self-contained, release source is supposed to work with any current canonic Python installation right out of the box.</p>
+   <p><b>For Windows users</b>, <a href='https://github.com/Dnyarri/PixelArtScaling/releases/latest' title='ScaleNx module and main program for single image and batch image rescaling, latest release, including compiled .exe files'>compiled <span class='git'>ScaleR-Vi.exe</span> and <span class='git'>ScaleNxGUI64.exe</span> for Windows&nbsp;10 64&#8209;bit and <span class='git'>ScaleNxGUI32.exe</span> for Windows&nbsp;XP 32&#8209;bit are available for download at newest release page</a>; what as to other platforms, since the program is pure Python and quite self-contained, release source is supposed to work with any current canonic Python installation right out of the box.</p>
   </div>
   <div class='justborder lightbg'>
    <p>Below is the illustration of Scale3xSFX interpolation of small black and white text, twice.</p>
@@ -124,7 +124,17 @@
       <tbody>
        <tr class='version'>
         <td class='version'>
-         <p class='left small'><a href='https://github.com/Dnyarri/PixelArtScaling/releases/latest' class='git' title='Current version of ScaleNx' target='_blank'>26.10.1.312</a></p>
+         <p class='left small'><a href='https://github.com/Dnyarri/PixelArtScaling/releases/latest' class='git' title='Current version of ScaleNx' target='_blank'>27.1.1.314</a></p>
+        </td>
+        <td class='version'>
+         <p class='left small'>Multithreading support added to ScaleNx.</p>
+         <p class='left small'>In human language, it means that ScaleNx speed now is directly proportional to CPU cores number, when run under free-threaded (no GIL) Python versions.</p>
+         <p class='left small'>In ultimate human language, it means that ScaleNx now runs much faster. The only unfortunate thing is that I can't tell you how much this "much" is - it depends on your system. For example, on my old notebook the speed is doubled; on a more modern systems speed benefit is bigger.</p>
+        </td>
+       </tr>
+       <tr class='version'>
+        <td class='version'>
+         <p class='left small'>26.10.1.312</p>
         </td>
         <td class='version'>
          <p class='left small'>Release is related to main GUI programs only.</p>
